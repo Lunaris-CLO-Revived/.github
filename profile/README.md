@@ -18,6 +18,7 @@ Lunaris CLO Revived is built on the work of many open source ROMs, teams and con
 - **LineageOS** for the SDK, device and HAL foundations and upstream fixes
 - **crDroid** for Launcher3, SystemUI and framework improvements
 - **AxionAOSP** for SDK components, Sandbox, AxThemeStore and UI additions
+- **AviumUI** for Pop-Up View (`AviumPopUpView`)
 - **PenguinOS** for Android 17 forward port references and fixes
 - **DerpFest** for customization features
 - **Evolution X** for PixelProps and system enhancements
